@@ -4,9 +4,17 @@ Updated: November 30, 2026 (America/Boise).
 
 ## Current checkpoint
 
-The GitHub connection successfully created the initial README on main, and the file was read back from GitHub. This setup adds the Team Melty workspace folders, import guidance, session records, build register, and test templates.
+Repository setup is complete. A continuity review on November 30, 2026 verified main at commit `e35943b600b7a3711d9b55a279a0b546a83ac7f8` by reading its instructions, state, session log, build register, import guide, role records, and complete repository tree. The Team Melty workspace folders, import guidance, session records, build register, and test templates are present.
 
 **Only documentation and workspace placeholders have been imported. Application source, disk images, and tested binaries have not been imported.**
+
+## Owner's import decision
+
+Lance will manually choose and upload the actual programs, disk images, forks, and applications needing work so he knows exactly what has been supplied. The next import begins with one exact package he supplies or selects. This continuity review did not import application files from historical conversations or headquarters links.
+
+## Current continuity reference
+
+Start from this repository's current state and latest session entry. The November 21 headquarters and its linked sources remain historical references; match their build and test claims to the exact supplied package before adopting them as current software status.
 
 ## Working priorities
 
@@ -38,6 +46,6 @@ Repository setup is not a software release. No assembler, emulator, or physical-
 
 ## Next session
 
-Read this file and docs/SESSION_LOG.md, then import one supplied component package using docs/IMPORT_GUIDE.md. Record the exact package and current owner-reported status before editing code.
+Read this file, AGENTS.md, the relevant team README, and docs/SESSION_LOG.md. Continue with the exact package Lance manually supplies or selects, using docs/IMPORT_GUIDE.md. Record its identity and current owner-reported status before editing code.
 
 No background polling, automatic synchronization of old conversations, or scheduled repository maintenance is configured.
