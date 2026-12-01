@@ -1,0 +1,15 @@
+# Preserve imported retro source and binary bytes by default.
+* -text
+# Repository documentation and configuration use LF line endings.
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+.gitattributes text eol=lf
+# Disk images and executable/package data are binary.
+*.dsk binary
+*.DSK binary
+*.bin binary
+*.BIN binary
+*.zip binary
+*.ZIP binary
